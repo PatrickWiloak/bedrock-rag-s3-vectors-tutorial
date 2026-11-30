@@ -372,6 +372,7 @@ bedrock-rag-s3-vectors-tutorial/
 ├── .github/workflows/ci.yml        # tsc, next build, cdk synth, terraform fmt + validate
 ├── config/
 │   ├── prompt-template.txt         # Answer style - read by BOTH deploy paths
+│   ├── orchestration-prompt-template.txt # Query rewriting - Claude 5.5 models need it; read by both
 │   └── cloudfront-url-rewrite.js   # Clean-URL viewer-request function - read by both
 ├── docs/                           # Tutorial chapters 01-07
 ├── terraform/                      # The same stack in Terraform (see its README)
@@ -516,8 +517,9 @@ Free, open-source projects from the [Nobler Works](https://noblerworks.com/) tea
 
 | Project | What it is | |
 |---|---|---|
-| 🛰️ **[IRONSIGHT](https://github.com/NoblerWorks-HQ/IRONSIGHT)** | Real-time OSINT command center - 50+ live intel feeds, no API keys | **[Website →](https://noblerworks-hq.github.io/IRONSIGHT/)** |
-| 🌍 **[War Games](https://github.com/NoblerWorks-HQ/WarGames)** | NATO, Russia, and China on one map, each commanded by an LLM | **[Website →](https://noblerworks-hq.github.io/WarGames/)** |
+| 🛰️ **[IRONSIGHT](https://github.com/NoblerWorks-HQ/IRONSIGHT)** | Real-time OSINT command center - 50+ live intel feeds, no API keys | **[Website →](https://ironsight.noblerworks.com/)** |
+| 🌍 **[War Games](https://github.com/NoblerWorks-HQ/WarGames)** | NATO, Russia, and China on one map, each commanded by an LLM | **[Website →](https://wargames.noblerworks.com/)** |
+| 🔮 **[Forbidden Knowledge](https://github.com/NoblerWorks-HQ/forbidden-knowledge)** | Lost civilizations, secret societies, banned books and Bible codes - every claim checked against the sources | **[Website →](https://forbidden.noblerworks.com/)** |
 | ⛏️ **[Minecraft Agentic Builder](https://github.com/NoblerWorks-HQ/minecraft-agentic)** | A crew of AI agents builds Minecraft worlds live in your browser | [Repo →](https://github.com/NoblerWorks-HQ/minecraft-agentic) |
 | 📚 **[AI Zero to Hero](https://github.com/PatrickWiloak/ai-zero-to-hero)** | Everything AI in one place: learn, use at work, build, govern, get hired - plus 156 landmark papers in plain language | **[Website →](https://ai.noblerworks.com/)** |
 | ☁️ **[Cloud Zero to Hero](https://github.com/PatrickWiloak/cloud-zero-to-hero)** | AWS, Azure, GCP, Kubernetes, DevOps and FinOps: 72 cert guides, concepts and labs | **[Website →](https://cloud.noblerworks.com/)** |
