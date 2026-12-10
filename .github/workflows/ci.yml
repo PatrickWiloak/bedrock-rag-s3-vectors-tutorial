@@ -40,9 +40,9 @@ jobs:
         working-directory: terraform
     steps:
       - uses: actions/checkout@v5
-      - uses: hashicorp/setup-terraform@v3
+      - uses: hashicorp/setup-terraform@dfe3c3f87815947d99a8997f908cb6525fc44e9e # v4.0.1
         with:
-          terraform_version: "1.13.*"
+          terraform_version: 1.13.5  # 2026-12-10: exact pin - HashiCorp CI breach 2026-12-05; no unpinned/new releases until rotation is confirmed
       - run: terraform fmt -check -recursive
       - run: terraform init -backend=false
       - run: terraform validate
